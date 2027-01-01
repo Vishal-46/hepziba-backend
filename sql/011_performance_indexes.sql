@@ -12,3 +12,4 @@ CREATE INDEX IF NOT EXISTS idx_prescriptions_patient_date
 
 CREATE INDEX IF NOT EXISTS idx_invoices_patient_date
   ON invoices (patient_id, invoice_date DESC);
+
